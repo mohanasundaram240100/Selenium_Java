@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="extentReportSuite">
+	<test name="extentReportTests">
+	
+		<listeners>
+			<listener name="ExtentReport.ExtentReportManager"/>
+		</listeners>
+		
+		<classes>
+		<class name=""/>
+				
+		</classes>
+	
+	</test>
+</suite>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [ParallelSuite]">
+  <test thread-count="5" name="ParallelTests(failed)">
+    <classes>
+      <class name="ParallelExecution.ParallelTest">
+        <methods>
+          <include name="testLogo"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- ParallelExecution.ParallelTest -->
+    </classes>
+  </test> <!-- ParallelTests(failed) -->
+</suite> <!-- Failed suite [ParallelSuite] -->

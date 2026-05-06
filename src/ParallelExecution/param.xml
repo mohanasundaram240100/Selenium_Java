@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite thread-count ="2" name="ParallelSuite" parallel="tests">
+
+	<test name="ParallelTests">
+	
+	<parameter name="browser" value="chrome"/>
+		<classes>
+			<class name="ParallelExecution.ParallelTest"/>
+		
+		
+		</classes>	
+	</test>
+</suite>
