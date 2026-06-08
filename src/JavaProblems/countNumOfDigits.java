@@ -1,0 +1,31 @@
+package JavaProblems;
+
+import java.util.Scanner;
+
+public class countNumOfDigits {
+
+	public static void main(String[] args) {
+
+		/*
+		Scanner sc = new Scanner(System.in);
+		System.out.println("Enter the number : ");
+		sc.nextInt();
+		int num=sc.nextInt();
+		
+		*/
+		
+		int number=121212;
+		
+		int count=0;
+		
+		while(number>0)
+		{
+			number=number/10;
+			count++;
+		}
+		System.out.println("Number of digits in the given number is: " + count);
+		
+		
+	}
+
+}
